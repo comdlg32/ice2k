@@ -584,8 +584,15 @@ fi
 #s/#0a2368/$selbackcolor/gI" $icewmtheme/taskbar/*.xpm $icewmtheme/frame*.xpm
 
 
-(echo '*background: '"$basecolor"
-echo '*foreground: '"$textcolor"
+(echo '*Background: '"$basecolor"
+echo '*Foreground: '"$textcolor"
+echo 'fltk.background: '"$basecolor"
+echo 'fltk.foreground: '"$textcolor"
+
+echo '*Text.background: '"$backcolor"
+echo '*Menu.background: '"$backcolor"
+echo '*Entry.background: '"$backcolor"
+echo '*Listbox.background: '"$backcolor"
 
 echo '*bottomShadowColor: '"$lightshadowcolor"
 echo '*topShadowColor: '"$lightcolor"
@@ -596,7 +603,6 @@ echo '*topShadowPixmap: none'
 echo 'xman*manualPage.background: '"$backcolor"
 echo 'xman*directory.background: '"$backcolor"
 echo '*selectBackground: '"$selbackcolor"
-echo '*Text.background: '"$backcolor"
 echo '*XmText.background: '"$backcolor"
 echo '*XmTextField.background: '"$backcolor"
 echo '*XmList.background: '"$backcolor"
