@@ -588,9 +588,9 @@ fi
 echo '*Foreground: '"$textcolor"
 echo 'fltk.background: '"$basecolor"
 echo 'fltk.foreground: '"$textcolor"
+echo '*Menu.background: '"$basecolor"
 
 echo '*Text.background: '"$backcolor"
-echo '*Menu.background: '"$backcolor"
 echo '*Entry.background: '"$backcolor"
 echo '*Listbox.background: '"$backcolor"
 
